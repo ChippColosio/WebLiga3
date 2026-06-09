@@ -97,7 +97,7 @@ fun FirebasePrototypeScreen(onBack: () -> Unit, viewModel: FirebaseViewModel = v
                         )
                         Text(
                             "Sincronizado às: ${dbState.lastUpdated}", 
-                            style = MaterialTheme.typography.labelExtraSmall,
+                            style = MaterialTheme.typography.labelSmall,
                             fontSize = 10.sp
                         )
                     }
